@@ -1,14 +1,30 @@
 [
   {
-    "id": "action-hr-119-185-10",
+    "id": "action-hr-119-185-18",
     "billId": "hr-119-185",
     "billNumber": "HR 185",
-    "text": "Received in the Senate.",
+    "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S5902-5904)",
+    "stage": "Second Chamber",
+    "timestamp": "2026-12-02"
+  },
+  {
+    "id": "action-hr-119-185-19",
+    "billId": "hr-119-185",
+    "billNumber": "HR 185",
+    "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+    "stage": "Second Chamber",
+    "timestamp": "2026-12-02"
+  },
+  {
+    "id": "action-hr-119-185-8",
+    "billId": "hr-119-185",
+    "billNumber": "HR 185",
+    "text": "Received in the Senate, read twice.",
     "stage": "Committee Review",
     "timestamp": "2026-12-01"
   },
   {
-    "id": "action-hr-119-185-11",
+    "id": "action-hr-119-185-9",
     "billId": "hr-119-185",
     "billNumber": "HR 185",
     "text": "The title of the measure was amended. Agreed to without objection.",
@@ -16,7 +32,7 @@
     "timestamp": "2026-12-01"
   },
   {
-    "id": "action-hr-119-185-12",
+    "id": "action-hr-119-185-10",
     "billId": "hr-119-185",
     "billNumber": "HR 185",
     "text": "Motion to reconsider laid on the table Agreed to without objection.",
@@ -24,7 +40,7 @@
     "timestamp": "2026-12-01"
   },
   {
-    "id": "action-hr-119-185-13",
+    "id": "action-hr-119-185-11",
     "billId": "hr-119-185",
     "billNumber": "HR 185",
     "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 419 - 4 (Roll no. 333). (text: CR H6451-6452)",
@@ -32,15 +48,15 @@
     "timestamp": "2026-12-01"
   },
   {
-    "id": "action-hr-119-185-14",
+    "id": "action-hr-119-185-12",
     "billId": "hr-119-185",
     "billNumber": "HR 185",
-    "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 419 - 4 (Roll no. 333).",
+    "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 419 - 4 (Roll no. 333). (text: CR H6451-6452)",
     "stage": "Passed Chamber",
     "timestamp": "2026-12-01"
   },
   {
-    "id": "action-hr-119-185-15",
+    "id": "action-hr-119-185-13",
     "billId": "hr-119-185",
     "billNumber": "HR 185",
     "text": "Considered as unfinished business. (consideration: CR H6458-6459)",
@@ -48,7 +64,7 @@
     "timestamp": "2026-12-01"
   },
   {
-    "id": "action-hr-119-185-16",
+    "id": "action-hr-119-185-14",
     "billId": "hr-119-185",
     "billNumber": "HR 185",
     "text": "At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.",
@@ -56,7 +72,7 @@
     "timestamp": "2026-12-01"
   },
   {
-    "id": "action-hr-119-185-17",
+    "id": "action-hr-119-185-15",
     "billId": "hr-119-185",
     "billNumber": "HR 185",
     "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 185.",
@@ -64,7 +80,7 @@
     "timestamp": "2026-12-01"
   },
   {
-    "id": "action-hr-119-185-18",
+    "id": "action-hr-119-185-16",
     "billId": "hr-119-185",
     "billNumber": "HR 185",
     "text": "Considered under suspension of the rules. (consideration: CR H6451-6457)",
@@ -72,7 +88,7 @@
     "timestamp": "2026-12-01"
   },
   {
-    "id": "action-hr-119-185-19",
+    "id": "action-hr-119-185-17",
     "billId": "hr-119-185",
     "billNumber": "HR 185",
     "text": "Mr. Massie moved to suspend the rules and pass the bill, as amended.",
@@ -381,22 +397,6 @@
     "billNumber": "HR 41",
     "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H3746-3749)",
     "stage": "Passed Chamber",
-    "timestamp": "2026-06-02"
-  },
-  {
-    "id": "action-hr-119-41-11",
-    "billId": "hr-119-41",
-    "billNumber": "HR 41",
-    "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 41.",
-    "stage": "Floor Debate",
-    "timestamp": "2026-06-02"
-  },
-  {
-    "id": "action-hr-119-41-12",
-    "billId": "hr-119-41",
-    "billNumber": "HR 41",
-    "text": "Considered under suspension of the rules. (consideration: CR H3746-3749)",
-    "stage": "Committee Review",
     "timestamp": "2026-06-02"
   }
 ]
