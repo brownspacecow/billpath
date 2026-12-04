@@ -8983,12 +8983,6 @@
       "status": "complete"
     },
     {
-      "date": "2025-01-03",
-      "stage": "Committee Assignment",
-      "label": "Referred to the Committee on Ways and Means, and in addition to the Committees on Agriculture, Armed Services, Veterans' Affairs, Oversight and Government Reform, Intelligence (Permanent Select), Foreign Affairs, Education and Workforce, Small Business, the Judiciary, Natural Resources, House Administration, Energy and Commerce, Homeland Security, Science, Space, and Technology, Appropriations, Rules, Ethics, Transportation and Infrastructure, the Budget, and Financial Services , for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "status": "complete"
-    },
-    {
       "date": "2025-03-12",
       "stage": "Committee Assignment",
       "label": "Referred to the Subcommittee on Economic Opportunity.",
@@ -9004,72 +8998,78 @@
       "date": "2026-12-01",
       "stage": "Committee Review",
       "label": "Received in the Senate, read twice.",
-      "status": "complete"
+      "status": "current"
     },
     {
       "date": "2026-12-01",
       "stage": "Committee Review",
       "label": "The title of the measure was amended. Agreed to without objection.",
-      "status": "complete"
+      "status": "current"
     },
     {
       "date": "2026-12-01",
       "stage": "Committee Review",
       "label": "Motion to reconsider laid on the table Agreed to without objection.",
-      "status": "complete"
+      "status": "current"
     },
     {
       "date": "2026-12-01",
       "stage": "Committee Review",
       "label": "On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 419 - 4 (Roll no. 333). (text: CR H6451-6452)",
-      "status": "complete"
+      "status": "current"
     },
     {
       "date": "2026-12-01",
       "stage": "Passed Chamber",
       "label": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by the Yeas and Nays: (2/3 required): 419 - 4 (Roll no. 333). (text: CR H6451-6452)",
-      "status": "complete"
+      "status": "upcoming"
     },
     {
       "date": "2026-12-01",
       "stage": "Committee Review",
       "label": "Considered as unfinished business. (consideration: CR H6458-6459)",
-      "status": "complete"
+      "status": "current"
     },
     {
       "date": "2026-12-01",
       "stage": "Floor Debate",
       "label": "At the conclusion of debate, the Yeas and Nays were demanded and ordered. Pursuant to the provisions of clause 8, rule XX, the Chair announced that further proceedings on the motion would be postponed.",
-      "status": "complete"
+      "status": "upcoming"
     },
     {
       "date": "2026-12-01",
       "stage": "Floor Debate",
       "label": "DEBATE - The House proceeded with forty minutes of debate on H.R. 185.",
-      "status": "complete"
+      "status": "upcoming"
     },
     {
       "date": "2026-12-01",
       "stage": "Committee Review",
       "label": "Considered under suspension of the rules. (consideration: CR H6451-6457)",
-      "status": "complete"
+      "status": "current"
     },
     {
       "date": "2026-12-01",
       "stage": "Committee Review",
       "label": "Mr. Massie moved to suspend the rules and pass the bill, as amended.",
-      "status": "complete"
-    },
-    {
-      "date": "2026-12-02",
-      "stage": "Second Chamber",
-      "label": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S5902-5904)",
       "status": "current"
     },
     {
       "date": "2026-12-02",
       "stage": "Second Chamber",
+      "label": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S5902-5904)",
+      "status": "upcoming"
+    },
+    {
+      "date": "2026-12-02",
+      "stage": "Second Chamber",
       "label": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent.",
+      "status": "upcoming"
+    },
+    {
+      "date": "2026-12-03",
+      "stage": "Committee Review",
+      "label": "Message on Senate action sent to the House.",
       "status": "current"
     }
   ]
